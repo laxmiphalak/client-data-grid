@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.app-header p {
+  margin: 10px 0 0 0;
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.data-generator {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.data-generator label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.data-generator label strong {
+  font-size: 14px;
+  color: #495057;
+}
+
+.data-generator input {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 150px;
+}
+
+.data-generator button {
+  padding: 8px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.15s;
+}
+
+.data-generator button:hover:not(:disabled) {
+  background: #218838;
+}
+
+.data-generator button:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.features,
+.architecture {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.features h2,
+.architecture h2 {
+  margin: 0 0 15px 0;
+  color: #212529;
+  font-size: 24px;
+}
+
+.features ul,
+.architecture ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features li,
+.architecture li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 15px;
+  color: #495057;
+}
+
+.features li:last-child,
+.architecture li:last-child {
+  border-bottom: none;
+}
+
+.features li strong,
+.architecture li strong {
+  color: #212529;
+  font-weight: 600;
+}
